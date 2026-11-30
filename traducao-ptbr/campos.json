@@ -1,0 +1,42 @@
+{
+ "maps": [
+  "lines",
+  "text",
+  "name"
+ ],
+ "interiors": [
+  "lines",
+  "text",
+  "name"
+ ],
+ "trainers.json": [
+  "after",
+  "ask",
+  "defeat",
+  "gift_speech",
+  "intro",
+  "intro_final",
+  "offer"
+ ],
+ "move_tutors.json": [
+  "intro"
+ ],
+ "species.json": [
+  "category",
+  "flavor"
+ ],
+ "items.json": [
+  "description"
+ ],
+ "town_map.json": [
+  "blurb"
+ ],
+ "wiki": [
+  "genus",
+  "category",
+  "pocket",
+  "habitat",
+  "shape",
+  "color"
+ ]
+}

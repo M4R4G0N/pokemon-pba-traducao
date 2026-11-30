@@ -1,0 +1,33 @@
+TRADUÇÃO PT-BR (feita por fãs) — Pokémon Battle Advanced 0.6.2a
+================================================================
+
+Este pacote NÃO contém o jogo. Ele traduz a cópia que você já tem.
+O jogo original não é alterado: é criada uma pasta nova "<pasta do jogo>-PTBR".
+
+Traduzido: menus, batalhas, diálogos, NPCs, placas, Codex/Pokédex e as
+DESCRIÇÕES de golpes, habilidades e itens.
+Fica em inglês: NOMES de golpes, habilidades, Pokémon, itens, pessoas e lugares.
+
+WINDOWS (não precisa instalar nada)
+  1. Extraia este ZIP. Se quiser, coloque a pasta "traducao-ptbr" dentro da pasta do jogo.
+  2. Dê dois cliques em "instalar.bat".
+     - Se a pasta não estiver dentro do jogo, abre uma janela para escolher a pasta do jogo.
+     - Se o PC não tiver Python, ele baixa o Python portátil oficial (python.org, ~10 MB)
+       só para esta pasta e confere o download.
+  3. Abra o PokemonBattleAdvanced.exe da pasta nova "...-PTBR".
+
+LINUX
+  1. ./instalar.sh "/caminho/da/pasta/do/jogo"
+     (precisa de Python 3.14+, ou: python3 -m pip install --user zstandard)
+  2. Abra o executável da pasta nova "...-PTBR".
+
+VERSÃO DO JOGO
+  O instalador confere a versão pelo arquivo .pck. Se não for a 0.6.2a testada, ele avisa
+  e pergunta se quer continuar: textos novos ficam em inglês e algo pode falhar.
+
+IMPORTANTE
+  - O save é o mesmo do jogo original. Não abra o original e o traduzido ao mesmo tempo.
+  - Para desinstalar: apague a pasta "-PTBR". O original nunca é modificado.
+  - Quando o jogo atualizar, rode o instalador de novo na versão nova.
+  - Não compatível com o mod Co-op (os dois alteram os mesmos scripts do jogo).
+  - Não redistribua a pasta "-PTBR" (ela contém o jogo). Compartilhe só este pacote.
