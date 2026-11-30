@@ -16,6 +16,29 @@ Cerca de **10.300 textos**:
 
 Ficam em inglês: **nomes** de golpes, habilidades, Pokémon, itens, pessoas e lugares.
 
+## Métricas da tradução (0.6.2a)
+
+**10.324 textos únicos** traduzidos, aplicados em **23.114 pontos do jogo** (o mesmo texto pode aparecer em vários lugares).
+
+| Categoria | Traduzidos no jogo |
+|---|---:|
+| Falas e diálogos (mapas, treinadores, NPCs) | 3.748 |
+| Falas e nomes em cenas (interiores) | 2.313 |
+| Interface e mensagens (menus, batalha, HUD) | 2.402 |
+| Registros da Pokédex | 152 |
+| Categorias de Pokémon | 152 |
+| Descrições de golpes | 271 |
+| Descrições de habilidades | 55 |
+| Descrições de itens | 167 |
+| Nomes de NPCs genéricos | 207 |
+| Codex: Pokémon | 6.086 |
+| Codex: itens | 5.873 |
+| Codex: efeitos de golpes | 1.688 |
+| **Total** | **23.114** |
+
+Contagem feita comparando o jogo original com o traduzido, arquivo por arquivo.
+Não traduzidos de propósito: nomes de golpes, habilidades, Pokémon, itens, pessoas e lugares.
+
 ## Como instalar
 
 Baixe o ZIP em **[Releases](../../releases)** e extraia.
