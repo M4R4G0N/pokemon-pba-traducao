@@ -163,6 +163,8 @@ def main():
                 sys.exit(f'Arquivo do pacote faltando ou corrompido: {nome}. Baixe o pacote de novo.')
     tr = json.load(open(os.path.join(AQUI, 'pt_BR.json'), encoding='utf-8'))
     campos = {k: set(v) for k, v in json.load(open(os.path.join(AQUI, 'campos.json'), encoding='utf-8')).items()}
+    ctx_path = os.path.join(AQUI, 'contexto.json')
+    ctx = json.load(open(ctx_path, encoding='utf-8')) if os.path.exists(ctx_path) else {}
     curtos_extra = json.load(open(os.path.join(AQUI, 'curtos.json'), encoding='utf-8'))
     PH = re.compile(r'%[-+0-9.]*[sdfxi%]|\[[^\]]*\]|\{[A-Z_]+\}|\\p')
     tr = {k: v for k, v in tr.items() if v != k and PH.findall(k) == PH.findall(v) and k.count('\n') == v.count('\n')}
@@ -192,7 +194,8 @@ def main():
         path = e[0].replace('res://', ''); data = None
         if e[0] in gdcs:
             d, ini, fim, cs, ids, toks = gdcs[e[0]]
-            nv = {j: tr[s] for j, (p, q, t, s) in enumerate(cs) if t == 4 and s in tr}
+            local = {**tr, **{k: v for k, v in ctx.get(path, {}).items() if k not in prot}}  # tradução específica do arquivo vence
+            nv = {j: local[s] for j, (p, q, t, s) in enumerate(cs) if t == 4 and s in local}
             if nv and not path.startswith('addons/'): data = gdc_gravar(d, ini, fim, cs, nv)
         elif path.startswith('data/') and path.endswith('.json') and not path.startswith('data/encounters/') \
                 and not path.endswith(SKIPF):

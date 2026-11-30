@@ -1,0 +1,8 @@
+{
+ "scripts/ui/pause_menu.gdc": {
+  "RUN": "FUGIR"
+ },
+ "scripts/world/picnic.gdc": {
+  "BENCH": "BANCO"
+ }
+}
